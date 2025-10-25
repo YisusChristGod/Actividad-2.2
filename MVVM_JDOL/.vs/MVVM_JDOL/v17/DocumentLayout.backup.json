@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\JDOL6\\source\\repos\\MVVM_JDOL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|c:\\users\\jdol6\\source\\repos\\mvvm_jdol\\mvvm_jdol\\platforms\\windows\\package.appxmanifest||{4D47164B-07B6-4A52-A855-728D6A2E2AA3}|Code",
+      "RelativeMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|solutionrelative:mvvm_jdol\\platforms\\windows\\package.appxmanifest||{4D47164B-07B6-4A52-A855-728D6A2E2AA3}|Code"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\JDOL6\\.nuget\\packages\\microsoft.windowsappsdk\\1.5.240802000\\buildTransitive\\Microsoft.Build.Msix.Packaging.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Package.appxmanifest",
+              "DocumentMoniker": "C:\\Users\\JDOL6\\source\\repos\\MVVM_JDOL\\MVVM_JDOL\\Platforms\\Windows\\Package.appxmanifest",
+              "RelativeDocumentMoniker": "MVVM_JDOL\\Platforms\\Windows\\Package.appxmanifest",
+              "ToolTip": "C:\\Users\\JDOL6\\source\\repos\\MVVM_JDOL\\MVVM_JDOL\\Platforms\\Windows\\Package.appxmanifest*",
+              "RelativeToolTip": "MVVM_JDOL\\Platforms\\Windows\\Package.appxmanifest*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001793|",
+              "WhenOpened": "2025-10-24T23:43:59.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Microsoft.Build.Msix.Packaging.targets",
+              "DocumentMoniker": "C:\\Users\\JDOL6\\.nuget\\packages\\microsoft.windowsappsdk\\1.5.240802000\\buildTransitive\\Microsoft.Build.Msix.Packaging.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\microsoft.windowsappsdk\\1.5.240802000\\buildTransitive\\Microsoft.Build.Msix.Packaging.targets",
+              "ToolTip": "C:\\Users\\JDOL6\\.nuget\\packages\\microsoft.windowsappsdk\\1.5.240802000\\buildTransitive\\Microsoft.Build.Msix.Packaging.targets",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\microsoft.windowsappsdk\\1.5.240802000\\buildTransitive\\Microsoft.Build.Msix.Packaging.targets",
+              "ViewState": "AgIAAFcBAAAAAAAAAADwv2oBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-10-24T23:31:49.911Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
