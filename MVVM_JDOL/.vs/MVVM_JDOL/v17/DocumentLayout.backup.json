@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|c:\\users\\jdol6\\downloads\\actividad-2.2-main\\mvvm_jdol\\mvvm_jdol\\mvvm\\viewmodels\\comandosviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|solutionrelative:mvvm_jdol\\mvvm\\viewmodels\\comandosviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|c:\\users\\jdol6\\downloads\\actividad-2.2-main\\mvvm_jdol\\mvvm_jdol\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|solutionrelative:mvvm_jdol\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|c:\\users\\jdol6\\downloads\\actividad-2.2-main\\mvvm_jdol\\mvvm_jdol\\mvvm\\views\\comandosview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|solutionrelative:mvvm_jdol\\mvvm\\views\\comandosview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|c:\\users\\jdol6\\downloads\\actividad-2.2-main\\mvvm_jdol\\mvvm_jdol\\mvvm\\views\\comandosview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|solutionrelative:mvvm_jdol\\mvvm\\views\\comandosview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|c:\\users\\jdol6\\downloads\\actividad-2.2-main\\mvvm_jdol\\mvvm_jdol\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|solutionrelative:mvvm_jdol\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|c:\\users\\jdol6\\downloads\\actividad-2.2-main\\mvvm_jdol\\mvvm_jdol\\mvvm\\views\\personview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|solutionrelative:mvvm_jdol\\mvvm\\views\\personview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|c:\\users\\jdol6\\downloads\\actividad-2.2-main\\mvvm_jdol\\mvvm_jdol\\mvvm\\views\\genteview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|solutionrelative:mvvm_jdol\\mvvm\\views\\genteview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|c:\\users\\jdol6\\downloads\\actividad-2.2-main\\mvvm_jdol\\mvvm_jdol\\mvvm\\viewmodels\\genteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{259562B2-9529-4C8F-B995-85E0EAA2FC29}|MVVM_JDOL\\MVVM_JDOL.csproj|solutionrelative:mvvm_jdol\\mvvm\\viewmodels\\genteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 239,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ComandosView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\MVVM\\Views\\ComandosView.xaml.cs",
+              "RelativeDocumentMoniker": "MVVM_JDOL\\MVVM\\Views\\ComandosView.xaml.cs",
+              "ToolTip": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\MVVM\\Views\\ComandosView.xaml.cs",
+              "RelativeToolTip": "MVVM_JDOL\\MVVM\\Views\\ComandosView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:47:19.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MVVM_JDOL\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\App.xaml.cs",
+              "RelativeToolTip": "MVVM_JDOL\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:39:40.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\App.xaml",
+              "RelativeDocumentMoniker": "MVVM_JDOL\\App.xaml",
+              "ToolTip": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\App.xaml",
+              "RelativeToolTip": "MVVM_JDOL\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T01:39:38.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PersonView.xaml",
+              "DocumentMoniker": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\MVVM\\Views\\PersonView.xaml",
+              "RelativeDocumentMoniker": "MVVM_JDOL\\MVVM\\Views\\PersonView.xaml",
+              "ToolTip": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\MVVM\\Views\\PersonView.xaml",
+              "RelativeToolTip": "MVVM_JDOL\\MVVM\\Views\\PersonView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T01:39:31.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ComandosView.xaml",
+              "DocumentMoniker": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\MVVM\\Views\\ComandosView.xaml",
+              "RelativeDocumentMoniker": "MVVM_JDOL\\MVVM\\Views\\ComandosView.xaml",
+              "ToolTip": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\MVVM\\Views\\ComandosView.xaml",
+              "RelativeToolTip": "MVVM_JDOL\\MVVM\\Views\\ComandosView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T01:39:28.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GenteView.xaml",
+              "DocumentMoniker": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\MVVM\\Views\\GenteView.xaml",
+              "RelativeDocumentMoniker": "MVVM_JDOL\\MVVM\\Views\\GenteView.xaml",
+              "ToolTip": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\MVVM\\Views\\GenteView.xaml",
+              "RelativeToolTip": "MVVM_JDOL\\MVVM\\Views\\GenteView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T01:39:25.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GenteViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\MVVM\\ViewModels\\GenteViewModel.cs",
+              "RelativeDocumentMoniker": "MVVM_JDOL\\MVVM\\ViewModels\\GenteViewModel.cs",
+              "ToolTip": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\MVVM\\ViewModels\\GenteViewModel.cs",
+              "RelativeToolTip": "MVVM_JDOL\\MVVM\\ViewModels\\GenteViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:38:50.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ComandosViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\MVVM\\ViewModels\\ComandosViewModel.cs",
+              "RelativeDocumentMoniker": "MVVM_JDOL\\MVVM\\ViewModels\\ComandosViewModel.cs",
+              "ToolTip": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\MVVM\\ViewModels\\ComandosViewModel.cs",
+              "RelativeToolTip": "MVVM_JDOL\\MVVM\\ViewModels\\ComandosViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:38:46.195Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
