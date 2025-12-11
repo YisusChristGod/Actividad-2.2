@@ -23,6 +23,14 @@ namespace MVVM_JDOL.MVVM.ViewModels
                 App.Current.MainPage.DisplayAlert("Titulo", "Mensaje", "Aceptar");
             });
 
+<<<<<<< HEAD
+=======
+            SearchCommand = new Command((s) =>
+            {
+                var data = s;
+            });
+
+>>>>>>> 89edd5d483b446e62ad648e498b2a300e3c676f0
         }
         private void Alert()
         {

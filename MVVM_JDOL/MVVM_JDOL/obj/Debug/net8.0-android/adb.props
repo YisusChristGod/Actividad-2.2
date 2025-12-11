@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 AdbTarget=-s MAX5250722040066
+=======
+AdbTarget=
+>>>>>>> 89edd5d483b446e62ad648e498b2a300e3c676f0
 AdbOptions=

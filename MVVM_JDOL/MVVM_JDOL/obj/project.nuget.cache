@@ -1,8 +1,14 @@
 {
   "version": 2,
+<<<<<<< HEAD
   "dgSpecHash": "aFqsoERJHGA=",
   "success": true,
   "projectFilePath": "C:\\Users\\JDOL6\\Downloads\\Actividad-2.2-main\\MVVM_JDOL\\MVVM_JDOL\\MVVM_JDOL.csproj",
+=======
+  "dgSpecHash": "b/TbVJoMRpg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\JDOL6\\source\\repos\\MVVM_JDOL\\MVVM_JDOL\\MVVM_JDOL.csproj",
+>>>>>>> 89edd5d483b446e62ad648e498b2a300e3c676f0
   "expectedPackageFiles": [
     "C:\\Users\\JDOL6\\.nuget\\packages\\googlegson\\2.10.1.4\\googlegson.2.10.1.4.nupkg.sha512",
     "C:\\Users\\JDOL6\\.nuget\\packages\\microsoft.extensions.configuration\\8.0.0\\microsoft.extensions.configuration.8.0.0.nupkg.sha512",

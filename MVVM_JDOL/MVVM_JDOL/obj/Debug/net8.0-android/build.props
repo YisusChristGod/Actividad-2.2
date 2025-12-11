@@ -24,8 +24,15 @@ androidgeneratejnimarshalmethods=false
 os=windows_nt
 androidincludedebugsymbols=true
 androidpackagenamingpolicy=lowercasecrc64
+<<<<<<< HEAD
 _nugetassetsfilehash=8fa972d0d1901831ae96c9b963fef33dc987c6c8c4f203b99a534cb55e205063
 typemapkind=strings-asm
 androidmanifestplaceholders=
 projectfullpath=c:\users\jdol6\downloads\actividad-2.2-main\mvvm_jdol\mvvm_jdol\mvvm_jdol.csproj
+=======
+_nugetassetsfilehash=41b61725cc8b44a204ac96dc8f1d1ee0f2c7a5fe21325cedd2b2b7475891d933
+typemapkind=strings-asm
+androidmanifestplaceholders=
+projectfullpath=c:\users\jdol6\source\repos\mvvm_jdol\mvvm_jdol\mvvm_jdol.csproj
+>>>>>>> 89edd5d483b446e62ad648e498b2a300e3c676f0
 androidusedesignerassembly=true

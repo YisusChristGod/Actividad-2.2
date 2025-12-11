@@ -1073,6 +1073,7 @@ C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\stamp\_
 C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\stamp\_GenerateJavaStubs.stamp
 C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\stamp\_GeneratePackageManagerJava.stamp
 C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\stamp\_ResolveLibraryProjectImports.stamp
+<<<<<<< HEAD
 C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\bin\Debug\net8.0-android\MVVM_JDOL.runtimeconfig.json
 C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\bin\Debug\net8.0-android\MVVM_JDOL.dll
 C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\bin\Debug\net8.0-android\MVVM_JDOL.pdb
@@ -2128,3 +2129,5 @@ C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0
 C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\stamp\_GenerateJavaStubs.stamp
 C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\stamp\_GeneratePackageManagerJava.stamp
 C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\stamp\_ResolveLibraryProjectImports.stamp
+=======
+>>>>>>> 89edd5d483b446e62ad648e498b2a300e3c676f0

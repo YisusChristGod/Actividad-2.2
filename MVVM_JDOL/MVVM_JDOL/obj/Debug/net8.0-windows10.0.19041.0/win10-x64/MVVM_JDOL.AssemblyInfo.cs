@@ -18,7 +18,11 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MVVM_JDOL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
+<<<<<<< HEAD
 [assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+50a62c1adaf04dec0fdfa7d3f8a308011ae467b9")]
+=======
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+>>>>>>> 89edd5d483b446e62ad648e498b2a300e3c676f0
 [assembly: System.Reflection.AssemblyProductAttribute("MVVM_JDOL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MVVM_JDOL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

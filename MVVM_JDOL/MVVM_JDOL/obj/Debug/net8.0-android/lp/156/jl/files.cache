@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\anim\nav_default_enter_anim.xml
 C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\anim\nav_default_exit_anim.xml
 C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\anim\nav_default_pop_enter_anim.xml
@@ -10,3 +11,17 @@ C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0
 C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\values\attr.xml
 C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\values\colors.xml
 C:\Users\JDOL6\Downloads\Actividad-2.2-main\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\values\styles.xml
+=======
+﻿C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\anim\nav_default_enter_anim.xml
+C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\anim\nav_default_exit_anim.xml
+C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\anim\nav_default_pop_enter_anim.xml
+C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\anim\nav_default_pop_exit_anim.xml
+C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\drawable\maui_splash.xml
+C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\drawable\maui_splash_image.xml
+C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\layout\drawer_layout.xml
+C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\layout\fragment_backstack.xml
+C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\layout\navigationlayout.xml
+C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\values\attr.xml
+C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\values\colors.xml
+C:\Users\JDOL6\source\repos\MVVM_JDOL\MVVM_JDOL\obj\Debug\net8.0-android\lp\156\jl\res\values\styles.xml
+>>>>>>> 89edd5d483b446e62ad648e498b2a300e3c676f0
